@@ -5,9 +5,9 @@
 /* @import "tailwindcss/preflight" */
 
 :root {
-  --background: #ffffff;
+  /* --background: #ffffff; */
   --foreground: #027eb3;
-  background: url('./components/img/backgroundImg.jpg');
+  background: blue;
 }
 
 @theme inline {

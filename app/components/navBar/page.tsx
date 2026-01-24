@@ -2,7 +2,7 @@ import Link from "next/link"
 
 export default function Navbar () {
     return(
-        <div className="h-80px bg-amber-100 text-black rounded-md m-0 mb-20" >
+        <div className="h-80px bg-[#f2f2f2] text-black rounded-md m-0 mb-20" >
         <div className="flex justify-center mt-2 mb-20 p-[10px]">
          <nav className="bg-white text-black w-[600px] h-[50px] flex justify-around items-center m-0 gap-8 rounded-md">
                 <div>Home Icon</div>

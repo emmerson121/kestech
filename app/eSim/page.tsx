@@ -31,12 +31,12 @@ export default function VirtualSim(){
     ]
 
     return(
-        <main className='p-[15px]'>
+        <main className='bg-blue-500 p-[20px]'>
             <div>
             <Navbar />
             </div>
-             <section className=''>
-                        <div className="min-h-screen bg-hero bg-cover bg-center bg-no-repeat flex justify-center gap-6 items-center w-full p-12 pb-8">
+             <section className='bg-[#f2f2f2] mb-16'>
+                        <div className="bg-center bg-no-repeat flex justify-center gap-6 items-center w-full p-12 pb-8">
                             <div className="w-[50%]">
                                 <div className="text-5xl text-blue-950 font-bold mb-4">Global Mobile Plans, In Seconds</div>
                                 <p className="mb-12">Our eSim powers your life with simple, powerful eSim mobile plans - no shops, no plastic, no contracts. Activate anywhere, stay connected everywhere.</p>

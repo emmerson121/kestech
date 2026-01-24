@@ -8,7 +8,7 @@ interface Props {
 
 export default function ForeignNumberCard({ number }: Props) {
   return (
-    <div className="border rounded-lg p-6 shadow-sm hover:shadow-md transition">
+    <div className="bg-[#f2f2f2] border rounded-lg p-6 shadow-sm hover:shadow-md transition">
       <h3 className="text-xl font-semibold text-black">
         {number.country} ({number.countryCode})
       </h3>

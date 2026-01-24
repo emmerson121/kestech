@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 
 export default function ForeignNumbersPage() {
   return (
-    <main className="max-w-7xl mx-auto px-6 py-12">
+    <main className="bg-blue-500 p-[20px]">
       <Navbar />
       <section className="text-center mb-10">
-        <h1 className="text-4xl text-black font-bold">Foreign Numbers</h1>
-        <p className="mt-4 text-gray-600">
+        <h1 className="text-4xl text-white font-bold">Foreign Numbers</h1>
+        <p className="mt-4 text-white">
           Expand your global presence with international virtual phone numbers.
         </p>
       </section>

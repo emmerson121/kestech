@@ -16,14 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function AirtimePage() {
+
   return (
-    <main className="max-w-7xl mx-auto px-6 py-12">
+    <main className="bg-blue-500 p-[20px]">
       <Navbar />
 
       <div>
       <section className="text-center mb-10">
-        <h1 className="text-4xl text-black font-bold">Purchase Airtime</h1>
-        <p className="mt-4 text-gray-600">
+        <h1 className="text-4xl text-white font-bold">Purchase Airtime</h1>
+        <p className="mt-4 text-white">
           Recharge your Nigerian mobile lines instantly across all networks.
         </p>
       </section>
@@ -37,8 +38,8 @@ export default function AirtimePage() {
 
       <div>
       <section className="text-center mb-10">
-        <h1 className="text-4xl text-black font-bold">Data Subscriptions</h1>
-        <p className="mt-4 text-gray-600">
+        <h1 className="text-4xl text-white font-bold">Data Subscriptions</h1>
+        <p className="mt-4 text-white">
           Buy affordable data plans for all networks and enjoy surfing the internet.
         </p>
       </section>

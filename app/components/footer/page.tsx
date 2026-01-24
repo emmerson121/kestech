@@ -7,7 +7,7 @@ export default function FooterPage() {
     return(
         <div>
             <footer className="">
-            <div className="flex w-full h-auto gap-[30px] text-black">
+            <div className="flex w-full h-auto gap-[30px] text-white">
             <div className="w-[30%]">
             <p>Home icon</p>
             <div className="mt-[30px] w-[70%]">
@@ -54,8 +54,8 @@ export default function FooterPage() {
 
                 <div className="w-[20%]">
                     <div className="flex mb-[50px]">
-                     <div className="p-2 w-[200px] h-[35px] border-[#a5a4a4] border-1 rounded-md text-sm">
-                    <input type="text" placeholder="Write Email" className="w-full h-full p-2 text-xs" />
+                     <div className="p-2 w-[200px] h-[35px] border-[#fff] border-1 rounded-md text-sm">
+                    <input type="text" placeholder="Write Email" className="w-full h-full p-2 text-xs text-white" />
                     </div>
                     <button className="w-[35px] h-[35px] bg-red-600 text-white p-2">
                         <svg className="w-full h-full fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z"/></svg>

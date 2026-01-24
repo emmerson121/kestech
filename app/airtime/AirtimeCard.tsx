@@ -17,7 +17,7 @@ export default function AirtimeCard({ service }: Props) {
           width={48}
           height={48}
         />
-        <h3 className="text-xl font-semibold">{service.network}</h3>
+        <h3 className="text-xl text-white font-semibold">{service.network}</h3>
       </div>
 
       <p className="mt-3 text-green-600 font-medium">
